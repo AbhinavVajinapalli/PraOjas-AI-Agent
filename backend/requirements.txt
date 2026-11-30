@@ -1,7 +1,12 @@
 fastapi==0.165.0
 uvicorn==0.54.0
+dependabot/pip/backend/pydantic-2.14.4
+sqlalchemy==2.1.8
+pydantic==2.14.4
+
 sqlalchemy==2.1.9
 pydantic==2.5.2
+main
 pydantic-settings==2.16.0
 alembic==1.20.0
 psycopg2-binary==2.9.9
